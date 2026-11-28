@@ -1,27 +1,27 @@
 {
- "id": "./bezalel.html",
+ "id": "./",
  "name": "BEZALEL",
  "short_name": "BEZALEL",
- "start_url": "./bezalel.html",
+ "start_url": "./",
  "scope": "./",
  "display": "standalone",
  "background_color": "#0b6e77",
  "theme_color": "#0b6e77",
  "icons": [
   {
-   "src": "icon-bezalel-192.png",
+   "src": "icon-192.png",
    "sizes": "192x192",
    "type": "image/png",
    "purpose": "any"
   },
   {
-   "src": "icon-bezalel-512.png",
+   "src": "icon-512.png",
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "any"
   },
   {
-   "src": "icon-bezalel-512.png",
+   "src": "icon-512.png",
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "maskable"

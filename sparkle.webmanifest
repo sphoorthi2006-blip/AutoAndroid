@@ -1,0 +1,30 @@
+{
+ "id": "./sparkle.html",
+ "name": "SPARKLE",
+ "short_name": "SPARKLE",
+ "start_url": "./sparkle.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#9333ea",
+ "theme_color": "#9333ea",
+ "icons": [
+  {
+   "src": "icon-sparkle-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-sparkle-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-sparkle-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

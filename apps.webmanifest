@@ -1,0 +1,30 @@
+{
+ "id": "./index.html",
+ "name": "My Apps",
+ "short_name": "My Apps",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#111827",
+ "theme_color": "#111827",
+ "icons": [
+  {
+   "src": "icon-apps-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-apps-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-apps-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

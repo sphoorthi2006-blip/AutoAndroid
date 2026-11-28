@@ -1,0 +1,30 @@
+{
+ "id": "./auto-svg.html",
+ "name": "AUTO SVG",
+ "short_name": "AUTO SVG",
+ "start_url": "./auto-svg.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#2563eb",
+ "theme_color": "#2563eb",
+ "icons": [
+  {
+   "src": "icon-auto-svg-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-auto-svg-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-auto-svg-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
